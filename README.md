@@ -10,4 +10,4 @@
 - **TEOConf 2025,** 스태프(운영진)
 - **FEConf 2025,** 스태프
 
-[![Velog GitHub stats](https://velog-github-badge.vercel.app/badge/nadnerde)](https://velog.io/@nadnerde/posts)
+[![velog](https://velo-card.profilecard.workers.dev/api?name=nadnerde&layout=thumbnail)](https://velog.io/@nadnerde)
